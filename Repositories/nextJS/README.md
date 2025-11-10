@@ -1,4 +1,17 @@
+# NextJS Project
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+
+## Project Structure
+
+```
+├── pages/           # Pages directory containing all routes
+│   ├── api/        # API routes
+│   └── index.js    # Homepage
+├── public/         # Static files (images, etc.)
+├── styles/         # CSS modules and global styles
+└── next.config.js  # Next.js configuration
+```
 
 ## Getting Started
 
